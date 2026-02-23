@@ -2,7 +2,7 @@
 <?compositeMetadataRepository version='1.0.0'?>
 <repository name='JBoss Tools Update Site' type='org.eclipse.equinox.internal.p2.metadata.repository.CompositeMetadataRepository' version='1.0.0'>
   <properties size='1'>
-    <property name='p2.timestamp' value='1771846662960'/>
+    <property name='p2.timestamp' value='1771849314623'/>
   </properties>
   <children size='3'>
     <child location='base'/>

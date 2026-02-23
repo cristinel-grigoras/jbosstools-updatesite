@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JBoss Tools Update Site</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+         background: #f5f5f5; color: #333; line-height: 1.6; }
+  .header { background: linear-gradient(135deg, #c41e3a 0%, #8b1528 100%);
+             color: white; padding: 2rem; text-align: center; }
+  .header h1 { font-size: 1.8rem; margin-bottom: 0.3rem; }
+  .header p { opacity: 0.9; font-size: 0.95rem; }
+  .container { max-width: 800px; margin: 0 auto; padding: 1.5rem; }
+  .install-box { background: white; border-radius: 8px; padding: 1.5rem;
+                  margin-bottom: 1.5rem; box-shadow: 0 1px 3px rgba(0,0,0,0.1); }
+  .install-box h2 { font-size: 1.1rem; margin-bottom: 0.8rem; color: #c41e3a; }
+  .url-box { background: #f8f8f8; border: 1px solid #ddd; border-radius: 4px;
+              padding: 0.6rem 1rem; font-family: monospace; font-size: 0.9rem;
+              word-break: break-all; margin: 0.5rem 0; }
+  ol { padding-left: 1.5rem; }
+  ol li { margin-bottom: 0.4rem; }
+  code { background: #eee; padding: 0.15rem 0.4rem; border-radius: 3px;
+         font-size: 0.85rem; }
+  .components { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+                 gap: 1rem; margin-bottom: 1.5rem; }
+  .component { background: white; border-radius: 8px; padding: 1.2rem;
+                box-shadow: 0 1px 3px rgba(0,0,0,0.1); }
+  .component h3 { font-size: 1rem; margin-bottom: 0.3rem; }
+  .component .stats { color: #666; font-size: 0.85rem; }
+  .component a { color: #c41e3a; text-decoration: none; font-size: 0.85rem; }
+  .component a:hover { text-decoration: underline; }
+  .footer { text-align: center; color: #999; font-size: 0.8rem; padding: 1rem; }
+  .badge { display: inline-block; background: #c41e3a; color: white;
+            font-size: 0.7rem; padding: 0.15rem 0.5rem; border-radius: 10px;
+            vertical-align: middle; margin-left: 0.3rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <h1>JBoss Tools Update Site</h1>
+  <p>Eclipse 2025-03 | Base + CDI + Quarkus</p>
+</div>
+<div class="container">
+  <div class="install-box">
+    <h2>Installation</h2>
+    <p>Add this URL as an Eclipse update site:</p>
+    <div class="url-box">https://cristinel-grigoras.github.io/jbosstools-updatesite</div>
+    <ol>
+      <li>In Eclipse: <code>Help</code> &rarr; <code>Install New Software...</code></li>
+      <li>Click <code>Add...</code>, paste the URL above</li>
+      <li>Select the features you want, click <code>Next</code></li>
+      <li>Accept the license and restart Eclipse</li>
+    </ol>
+  </div>
+  <h2 style="font-size: 1.1rem; margin-bottom: 0.8rem;">Components</h2>
+  <div class="components">
+    <div class="component">
+      <h3>Base <span class="badge">foundation</span></h3>
+      <p class="stats">39 features, 112 plugins</p>
+      <a href="base/">Browse repository</a>
+    </div>
+    <div class="component">
+      <h3>CDI / JavaEE <span class="badge">cdi</span></h3>
+      <p class="stats">16 features, 32 plugins</p>
+      <a href="javaee/">Browse repository</a>
+    </div>
+    <div class="component">
+      <h3>Quarkus <span class="badge">quarkus</span></h3>
+      <p class="stats">4 features, 24 plugins</p>
+      <a href="quarkus/">Browse repository</a>
+    </div>
+  </div>
+  <div class="install-box">
+    <h2>P2 Metadata</h2>
+    <p>
+      <a href="compositeContent.xml" style="color:#c41e3a">compositeContent.xml</a> |
+      <a href="compositeArtifacts.xml" style="color:#c41e3a">compositeArtifacts.xml</a> |
+      <a href="p2.index" style="color:#c41e3a">p2.index</a>
+    </p>
+    <p style="margin-top:0.5rem; font-size:0.85rem; color:#666;">
+      Total: 168 plugins, 59 features (144M)
+    </p>
+  </div>
+</div>
+<div class="footer">
+  Published 2026-02-23 12:21 UTC |
+  <a href="https://github.com/cristinel-grigoras/jbosstools-updatesite" style="color:#999">GitHub</a>
+</div>
+</body>
+</html>
