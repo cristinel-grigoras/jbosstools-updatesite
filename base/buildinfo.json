@@ -1,0 +1,27 @@
+{
+    "timestamp" : 1771694658183,
+    "revision" : {
+        "HEAD" : "ed510434589d55f1b5273d551538dbd6d3e7f93f",
+        "currentBranch" : "refs/heads/main",
+        "knownReferences" : null
+    },
+    "properties" : {
+        "TARGET_PLATFORM_VERSION_MAXIMUM" : "null",
+        "java.version" : "21.0.10",
+        "user.dir" : "/home/grigoras/proiecte/jboss-tools/workspace/base",
+        "os.arch" : "amd64",
+        "RELEASE" : "null",
+        "BUILD_ALIAS" : "null",
+        "JOB_NAME" : "null",
+        "os.version" : "6.8.0-100-generic",
+        "BUILD_NUMBER" : "null",
+        "TARGET_PLATFORM_VERSION" : "null",
+        "NODE_NAME" : "null",
+        "HOSTNAME" : "grig",
+        "java.vendor" : "Ubuntu",
+        "os.name" : "Linux",
+        "ZIPSUFFIX" : "null",
+        "WORKSPACE" : "/home/grigoras/proiecte/jboss-tools/workspace/base"
+    },
+    "upstream" : {"https://download.eclipse.org/releases/2025-03/" : "Build info file not accessible: https://download.eclipse.org/releases/2025-03/buildinfo.json"}
+}
